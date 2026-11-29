@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0",
-  "source_hash": "52a25afdf2eea3bf77b9055053b435292e0bc9aa7f2ce007917c5cad8b76268d",
+  "source_hash": "c7c2b10ce1e967efb86af0ca1f270dace31cda84070e3ede5662aaf2b2778f91",
   "events": 7,
   "by_group": {
-    "outros-esportes": 4,
-    "red-bull": 3
+    "outros-esportes": 5,
+    "red-bull": 2
   },
   "import": {
     "source_rows": 7,
@@ -12,9 +12,9 @@
     "unique_events": 7,
     "deduplicated": 0,
     "changes": {
-      "created": 0,
+      "created": 1,
       "updated": 0,
-      "unchanged": 7
+      "unchanged": 6
     }
   },
   "dry_run": {
@@ -27,7 +27,7 @@
       "missing_uid": 0,
       "duplicate_delete": 0,
       "scope_delete": 0,
-      "existing_future": 9,
+      "existing_future": 8,
       "privacy_violations": 0,
       "duplicate_reviews": 0
     },
@@ -43,7 +43,7 @@
       "missing_uid": 0,
       "duplicate_delete": 0,
       "scope_delete": 0,
-      "existing_future": 9,
+      "existing_future": 8,
       "privacy_violations": 0,
       "duplicate_reviews": 0
     },
@@ -61,7 +61,7 @@
         "missing_uid": 0,
         "duplicate_delete": 0,
         "scope_delete": 0,
-        "existing_future": 9,
+        "existing_future": 8,
         "privacy_violations": 0,
         "duplicate_reviews": 0
       }
