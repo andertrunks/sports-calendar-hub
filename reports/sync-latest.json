@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "source_hash": "8bd9860376fe595495600c837e742484cf0bd70546ac3f38f26138eab38060fa",
+  "source_hash": "1f8af482a547b59cfc89a857ddce02e050c25295fba95c7c519e8813d4863f75",
   "events": 7,
   "by_group": {
     "outros-esportes": 5,
@@ -13,8 +13,8 @@
     "deduplicated": 0,
     "changes": {
       "created": 0,
-      "updated": 1,
-      "unchanged": 6
+      "updated": 0,
+      "unchanged": 7
     }
   },
   "dry_run": {
