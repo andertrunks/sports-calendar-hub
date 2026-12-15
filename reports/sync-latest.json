@@ -1,32 +1,32 @@
 {
   "schema_version": "2.0",
-  "source_hash": "1f8c130491b7745f50f97cca6ad5aa7353099f96a9b6856a9cd98dff90c6ed22",
-  "events": 4,
+  "source_hash": "352c48fd2eef45bd3bf14fea98e8d9bd9a394241510c72b658bafb3853b1faae",
+  "events": 3,
   "by_group": {
-    "outros-esportes": 4
+    "outros-esportes": 3
   },
   "import": {
-    "source_rows": 4,
-    "in_scope": 4,
-    "unique_events": 4,
+    "source_rows": 3,
+    "in_scope": 3,
+    "unique_events": 3,
     "deduplicated": 0,
     "changes": {
       "created": 0,
       "updated": 0,
-      "unchanged": 4
+      "unchanged": 3
     }
   },
   "dry_run": {
     "plan": {
       "create": 0,
-      "update": 4,
+      "update": 3,
       "unchanged": 0,
       "delete": 0,
       "primary_delete": 0,
       "missing_uid": 0,
       "duplicate_delete": 0,
       "scope_delete": 0,
-      "existing_future": 4,
+      "existing_future": 3,
       "privacy_violations": 0,
       "duplicate_reviews": 0
     },
@@ -36,31 +36,31 @@
     "plan": {
       "create": 0,
       "update": 0,
-      "unchanged": 4,
+      "unchanged": 3,
       "delete": 0,
       "primary_delete": 0,
       "missing_uid": 0,
       "duplicate_delete": 0,
       "scope_delete": 0,
-      "existing_future": 4,
+      "existing_future": 3,
       "privacy_violations": 0,
       "duplicate_reviews": 0
     },
     "result": {
       "created": 0,
-      "updated": 4,
+      "updated": 3,
       "unchanged": 0,
       "deleted": 0,
       "post_validation": {
         "create": 0,
         "update": 0,
-        "unchanged": 4,
+        "unchanged": 3,
         "delete": 0,
         "primary_delete": 0,
         "missing_uid": 0,
         "duplicate_delete": 0,
         "scope_delete": 0,
-        "existing_future": 4,
+        "existing_future": 3,
         "privacy_violations": 0,
         "duplicate_reviews": 0
       }
