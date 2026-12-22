@@ -3,8 +3,8 @@
   "snapshot": {
     "source": "Sports Calendar Hub Gateway",
     "sheet": "Eventos",
-    "source_hash": "f9677cf6621b6ef1460e84c6ff3bfaca3566c552457fa78b077569d5b7fbc9f4",
-    "imported_at": "2026-12-21T15:00:01-03:00",
+    "source_hash": "01271985b77c361a4586c83ee0125fd987d896d4f7dfa98714ed31f798fcd7bb",
+    "imported_at": "2026-12-21T23:14:51-03:00",
     "privacy": "IDs de origem somente como hashes SHA-256; sem credenciais ou participantes."
   },
   "events": [
@@ -41,7 +41,7 @@
       "priority": 100,
       "created_at": "2026-11-29T12:02:02-03:00",
       "last_modified": "2026-11-29T18:05:32-03:00",
-      "last_verified": "2026-12-21T12:29:14-03:00",
+      "last_verified": "2026-12-21T18:05:36-03:00",
       "highlight_reason": "",
       "managed_by": "sports-calendar-hub",
       "scope_version": "2.0",
@@ -80,7 +80,7 @@
       "priority": 100,
       "created_at": "2026-12-05T12:02:01-03:00",
       "last_modified": "2026-12-05T18:05:32-03:00",
-      "last_verified": "2026-12-21T12:29:14-03:00",
+      "last_verified": "2026-12-21T18:05:36-03:00",
       "highlight_reason": "",
       "managed_by": "sports-calendar-hub",
       "scope_version": "2.0",
