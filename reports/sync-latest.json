@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "source_hash": "7120eeac4c3ab02904098dfbdd1a3533a4922afe48f9d6f8de2e347c0d8ffd4d",
+  "source_hash": "3bbb719542f9eaa7d90f99564b527c441061b0df865ea8099cb8980bfa693fe7",
   "events": 2,
   "by_group": {
     "outros-esportes": 2
@@ -26,7 +26,7 @@
       "missing_uid": 0,
       "duplicate_delete": 0,
       "scope_delete": 0,
-      "existing_future": 2,
+      "existing_future": 1,
       "privacy_violations": 0,
       "duplicate_reviews": 0
     },
@@ -42,7 +42,7 @@
       "missing_uid": 0,
       "duplicate_delete": 0,
       "scope_delete": 0,
-      "existing_future": 2,
+      "existing_future": 1,
       "privacy_violations": 0,
       "duplicate_reviews": 0
     },
@@ -60,7 +60,7 @@
         "missing_uid": 0,
         "duplicate_delete": 0,
         "scope_delete": 0,
-        "existing_future": 2,
+        "existing_future": 1,
         "privacy_violations": 0,
         "duplicate_reviews": 0
       }
