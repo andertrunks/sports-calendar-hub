@@ -1,25 +1,25 @@
 {
   "schema_version": "2.0",
-  "source_hash": "d55dbf93b623e3562506fbe2433e5401651f660827fb2e40c83fcc12887fdc8d",
-  "events": 2,
+  "source_hash": "ebdc6b1792e4e11acdf6b44cfd5fc47850ed988ecc51efd72138eff3ce9ccb1c",
+  "events": 1,
   "by_group": {
-    "outros-esportes": 2
+    "outros-esportes": 1
   },
   "import": {
-    "source_rows": 2,
-    "in_scope": 2,
-    "unique_events": 2,
+    "source_rows": 1,
+    "in_scope": 1,
+    "unique_events": 1,
     "deduplicated": 0,
     "changes": {
       "created": 0,
       "updated": 0,
-      "unchanged": 2
+      "unchanged": 1
     }
   },
   "dry_run": {
     "plan": {
       "create": 0,
-      "update": 2,
+      "update": 1,
       "unchanged": 0,
       "delete": 0,
       "primary_delete": 0,
@@ -36,7 +36,7 @@
     "plan": {
       "create": 0,
       "update": 0,
-      "unchanged": 2,
+      "unchanged": 1,
       "delete": 0,
       "primary_delete": 0,
       "missing_uid": 0,
@@ -48,13 +48,13 @@
     },
     "result": {
       "created": 0,
-      "updated": 2,
+      "updated": 1,
       "unchanged": 0,
       "deleted": 0,
       "post_validation": {
         "create": 0,
         "update": 0,
-        "unchanged": 2,
+        "unchanged": 1,
         "delete": 0,
         "primary_delete": 0,
         "missing_uid": 0,
